@@ -1,0 +1,33 @@
+{
+ "n": 4883,
+ "name": "Capsule Wardrobe Guide",
+ "function": "Interactive capsule wardrobe guide with educational guidance, myths and truths and FAQs",
+ "palette": "#219ebc",
+ "layout": "rail",
+ "port": 48830,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (capsule wardrobe pieces)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"26\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\"/><rect x=\"64\" y=\"26\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#219ebc\"/><rect x=\"26\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#219ebc\" opacity=\"0.55\"/><rect x=\"64\" y=\"64\" width=\"30\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\"/></svg>"
+}
